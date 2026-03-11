@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Simple Chatbot</title>
+</head>
+
+<body>
+
+<h2>Simple Chatbot</h2>
+
+<input type="text" id="userInput" placeholder="Type message">
+<button onclick="chat()">Send</button>
+
+<p id="botReply"></p>
+
+<script>
+function chat() {
+    var input = document.getElementById("userInput").value;
+    var reply = "";
+
+    if(input == "hello"){
+        reply = "Hi!";
+    }
+    else if(input == "how are you"){
+        reply = "I am fine.";
+    }
+    else if(input == "bye"){
+        reply = "Goodbye!";
+    }
+    else{
+        reply = "I don't understand.";
+    }
+
+    document.getElementById("botReply").innerHTML = reply;
+}
+</script>
+
+</body>
+</html>
